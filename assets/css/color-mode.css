@@ -1,5 +1,5 @@
-/* Black and white is the default on every fresh page load. */
-html:not([data-color-mode="color"]) body > :not(.color-mode-switch) {
+/* Color is the default; apply grayscale only when monochrome is selected. */
+html[data-color-mode="monochrome"] body > :not(.color-mode-switch) {
   filter: grayscale(1);
 }
 

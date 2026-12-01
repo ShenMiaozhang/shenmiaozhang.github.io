@@ -19,6 +19,6 @@
     });
   });
 
-  setMode('monochrome');
+  setMode('color');
   control.hidden = false;
 }());
